@@ -1,0 +1,61 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body {
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 350px;
+}
+
+.result-container {
+    background: #f4f4f4;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    word-break: break-all;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2980b9;
+}
+
+.setting {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.btn-generate {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #27ae60;
+    color: white;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                      url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070');
+    
+    background-size: cover;        
+    background-position: center;  
+    background-repeat: no-repeat;   
+    background-attachment: fixed;   
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
